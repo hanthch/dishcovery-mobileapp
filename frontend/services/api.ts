@@ -2,7 +2,7 @@ import axios from 'axios';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
 // Replace with your machine's local IP for physical device testing
-const BASE_URL = 'http://192.168.1.XX:3000/api/v1'; 
+const BASE_URL = 'http://192.168.52.104:3000/api/v1'; 
 
 /**
  * 1. THE ENGINE (apiClient)
